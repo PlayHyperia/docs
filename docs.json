@@ -364,5 +364,15 @@
         ]
       }
     ]
-  }
+  },
+  "redirects": [
+    {
+      "source": "/quickstart",
+      "destination": "/getting-started/quickstart"
+    },
+    {
+      "source": "/architecture",
+      "destination": "/getting-started/architecture"
+    }
+  ]
 }
